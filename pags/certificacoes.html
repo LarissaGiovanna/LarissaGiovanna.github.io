@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/certificacoes.css">
+    <link rel="shortcut icon" href="../img/favicon.png" type="image/x-icon">
+    <title>Portifólio - Certificações</title>
+</head>
+
+<body>
+    <header>
+        <span class="logo" onclick="window.location.href='../index.html'">
+            <i class="led"></i> LarissaGiovanna
+        </span>
+        <nav class="pags">
+            <a href="../index.html#projetos">projetos</a>
+            <a href="trajetoria.html">trajetória</a>
+            <a href="certificacoes.html" class="atual">certificações</a>
+            <a href="../index.html#contato">contato</a>
+            <button id="modo-tema" type="button">modo claro</button>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="cabecalho-certificacoes">
+            <section class="textos">
+                <p class="mono cor-laranja"><i class="led"></i> cursos e credenciais</p>
+                <h1 class="titulo">Certificações<span class="cor-laranja">_</span></h1>
+                <p>
+                    Cursos, bootcamps e provas que fizeram parte do meu aprendizado. Cada cartão leva à
+                    credencial original.
+                </p>
+            </section>
+            <section class="numeros">
+                <div class="numero-certificados cartao titulo">06
+                    <div class="mono">certificados</div>
+                </div>
+                <div class="em-andamento mono">em andamento:<br><b>React Native</b></div>
+            </section>
+        </section>
+
+        <svg class="trilha-certificacoes" aria-hidden="true" viewBox="0 0 1072 24" preserveAspectRatio="none">
+            <path class="linha" d="M0 12H400L416 4H656L672 12H1072"></path>
+            <path class="linha trilha-animada" d="M0 12H400L416 4H656L672 12H1072"></path>
+        </svg>
+
+        <nav class="filtros">
+            <button type="button" class="chip ativo" id="filtro-todas">todas</button>
+            <button type="button" class="chip desligado" id="filtro-web">web</button>
+            <button type="button" class="chip desligado" id="filtro-mobile">mobile</button>
+            <button type="button" class="chip desligado" id="filtro-programacao">programação</button>
+            <button type="button" class="chip desligado" id="filtro-idiomas">idiomas</button>
+        </nav>
+
+        <section class="lista-certificacoes">
+            <article class="certificado cartao" data-categoria="web">
+                <div class="imagem slot-imagem">Certificado</div>
+                <p class="emissor mono"><i class="led"></i> emissor · 20XX</p>
+                <h2>Nome da certificação</h2>
+                <p>Breve descrição do que o curso cobriu. Carga horária: XX h.</p>
+                <div class="chips"><span class="chip">React</span></div>
+                <a href="#" class="credencial mono">ver credencial →</a>
+            </article>
+            <article class="certificado cartao" data-categoria="programacao">
+                <div class="imagem slot-imagem">Certificado</div>
+                <p class="emissor mono"><i class="led"></i> emissor · 20XX</p>
+                <h2>Nome da certificação</h2>
+                <p>Breve descrição do que o curso cobriu. Carga horária: XX h.</p>
+                <div class="chips"><span class="chip">Python</span></div>
+                <a href="#" class="credencial mono">ver credencial →</a>
+            </article>
+            <article class="certificado cartao" data-categoria="web">
+                <div class="imagem slot-imagem">Certificado</div>
+                <p class="emissor mono"><i class="led"></i> emissor · 20XX</p>
+                <h2>Nome da certificação</h2>
+                <p>Breve descrição do que o curso cobriu. Carga horária: XX h.</p>
+                <div class="chips"><span class="chip">Django</span></div>
+                <a href="#" class="credencial mono">ver credencial →</a>
+            </article>
+            <article class="certificado cartao" data-categoria="web">
+                <div class="imagem slot-imagem">Certificado</div>
+                <p class="emissor mono"><i class="led"></i> emissor · 20XX</p>
+                <h2>Nome da certificação</h2>
+                <p>Breve descrição do que o curso cobriu. Carga horária: XX h.</p>
+                <div class="chips"><span class="chip">TypeScript</span></div>
+                <a href="#" class="credencial mono">ver credencial →</a>
+            </article>
+            <article class="certificado cartao" data-categoria="programacao">
+                <div class="imagem slot-imagem">Certificado</div>
+                <p class="emissor mono"><i class="led"></i> emissor · 20XX</p>
+                <h2>Nome da certificação</h2>
+                <p>Breve descrição do que o curso cobriu. Carga horária: XX h.</p>
+                <div class="chips"><span class="chip">C</span></div>
+                <a href="#" class="credencial mono">ver credencial →</a>
+            </article>
+            <article class="certificado cartao andamento" data-categoria="mobile">
+                <div class="imagem slot-imagem">Certificado</div>
+                <p class="emissor verde mono"><i class="led verde"></i> em andamento</p>
+                <h2>React Native</h2>
+                <p>Curso em andamento. Atualize com emissor e previsão de conclusão.</p>
+                <div class="chips"><span class="chip verde">Mobile</span></div>
+                <span class="credencial-em-breve mono">credencial em breve</span>
+            </article>
+        </section>
+
+        <section class="contato cartao">
+            <h2 class="titulo">Vamos conversar?</h2>
+            <a href="trajetoria.html" class="mono">ver trajetória</a>
+            <a href="../index.html#contato" class="botao botao-destaque">Falar comigo</a>
+        </section>
+        <div class="espaco-final"></div>
+    </main>
+
+    <nav class="navegacao-inferior">
+        <a href="../index.html">início</a>
+        <a href="projetos.html">projetos</a>
+        <a href="trajetoria.html">trajetória</a>
+        <a href="certificacoes.html" class="atual">certificados</a>
+    </nav>
+    <script src="../js/certificacoes.js"></script>
+    <script src="../js/tema.js"></script>
+</body>
+
+</html>

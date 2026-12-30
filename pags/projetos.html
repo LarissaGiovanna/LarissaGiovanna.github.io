@@ -12,216 +12,232 @@
 
 <body>
     <header>
-        <nav class="infos">
-            <div class="container-img">
-                <img src="../img/larissa.png" alt="Foto de perfil">
-            </div>
-            <section class="nomes" onclick="window.location.href='../index.html'">
-                <h1>LarissaGiovanna</h1>
-                <p>Estudante de Ciência da Computação</p>
-            </section>
-        </nav>
+        <span class="logo" onclick="window.location.href='../index.html'">
+            <i class="led"></i> LarissaGiovanna
+        </span>
         <nav class="pags">
-            <a href="projetos.html">Projetos</a>
+            <a href="../index.html#projetos" class="atual">projetos</a>
+            <a href="trajetoria.html">trajetória</a>
+            <a href="certificacoes.html">certificações</a>
+            <a href="../index.html#contato">contato</a>
+            <button id="modo-tema" type="button">modo claro</button>
         </nav>
     </header>
-    <main>
-        <section class="projetos-container">
-            <h1>Meus Projetos</h1>
-            <nav class="tipos">
-                <p id="academicos">Acadêmicos</p>
-                |
-                <p id="pessoais">Pessoais</p>
-            </nav>
-            <div class="lista-projetos">
-
-                <div id="projetos-academicos" class="projetos">
-                    <article>
-                        <div class="projeto">
-                            <img src="../img/watemelon.png" alt="imagem do projeto">
-                            <h1>Watermelon Game</h1>
-                            <p>Um jogo casual feito com C estilo suika game, onde o objetivo é juntar frutas e formar uma melancia.</p>
-                            <section class="links">
-                                <span class="github">
-                                    <img src="../img/github-logo-black.png" alt="github"
-                                        onclick="window.location.href='https://github.com/RiosGabri/Watermelon_Game'">
-                                </span>
-                            </section>
+    <main class="container">
+        <h1 class="titulo titulo-projetos">Meus Projetos</h1>
+        <nav class="tipos">
+            <button type="button" class="chip ativo" id="academicos">Acadêmicos</button>
+            <button type="button" class="chip desligado" id="pessoais">Pessoais</button>
+        </nav>
+        <section class="lista-projetos">
+                <div id="projetos-academicos">
+                    <article class="projeto cartao">
+                        <div class="imagem"><img src="../img/watemelon.png" alt="imagem do projeto"></div>
+                        <p class="categoria mono"><i class="led"></i> jogo · C</p>
+                        <h2>Watermelon Game</h2>
+                        <p>Um jogo casual feito com C estilo suika game, onde o objetivo é juntar frutas e formar uma melancia.</p>
+                        <div class="tecnologias-projeto">
+                            <span class="chip">C</span>
                         </div>
-                        <div class="projeto">
-                            <img src="../img/organizei.png" alt="imagem do projeto">
-                            <h1>Organizei</h1>
-                            <p>Aplicação web de gestão financeira pessoal: controle de gastos, investimentos, metas e assinaturas feita com o framework Django.</p>
-                            <section class="links">
-                                <span class="site">
-                                    <img src="../img/link.png" alt="Acessar o site"
-                                        onclick="window.location.href='https://organizei-bac0fjgtbgajhabb.brazilsouth-01.azurewebsites.net/accounts/login/'">
-                                </span>
-                                <span class="github">
-                                    <img src="../img/github-logo-black.png" alt="github"
-                                        onclick="window.location.href='https://github.com/DoctahW/organizei'">
-                                </span>
-                            </section>
-                        </div>
+                        <section class="links">
+                            <span class="github">
+                                <img src="../img/github-logo-black.png" alt="github"
+                                    onclick="window.location.href='https://github.com/RiosGabri/Watermelon_Game'">
+                            </span>
+                        </section>
                     </article>
-                    <article>
-                        <div class="projeto">
-                            <img src="../img/recife-hub.png" alt="imagem do projeto">
-                            <h1>Recife Hub</h1>
-                            <p>Um aplicativo web para consulta de rotas e informações sobre ônibus na Região
-                                Metropolitana do Recife, desenvolvido com HTML, CSS, JavaScript.</p>
-                            <section class="links">
-                                <span class="site">
-                                    <img src="../img/link.png" alt="Acessar o site"
-                                        onclick="window.location.href='https://recifehub.onrender.com/'">
-                                </span>
-                                <span class="github">
-                                    <img src="../img/github-logo-black.png" alt="github"
-                                        onclick="window.location.href='https://github.com/LucazinnDEV/projetoIHC'">
-                                </span>
-                            </section>
+                    <article class="projeto cartao">
+                        <div class="imagem"><img src="../img/organizei.png" alt="imagem do projeto"></div>
+                        <p class="categoria mono"><i class="led"></i> web · Django</p>
+                        <h2>Organizei</h2>
+                        <p>Aplicação web de gestão financeira pessoal: controle de gastos, investimentos, metas e assinaturas feita com o framework Django.</p>
+                        <div class="tecnologias-projeto">
+                            <span class="chip">Django</span>
                         </div>
-                        <div class="projeto">
-                            <img src="../img/piscina.png" alt="imagem do projeto">
-                            <h1>Área de uma Piscina</h1>
-                            <p>Programa em Python que calcula a área aproximada de uma piscina usando Integrais e Método
-                                do Trapézio.</p>
-                            <section class="links">
-                                <span class="github">
-                                    <img src="../img/github-logo-black.png" alt="github"
-                                        onclick="window.location.href='https://github.com/LarissaGiovanna/math'">
-                                </span>
-                            </section>
-                        </div>
+                        <section class="links">
+                            <span class="site">
+                                <img src="../img/link.png" alt="Acessar o site"
+                                    onclick="window.location.href='https://organizei-bac0fjgtbgajhabb.brazilsouth-01.azurewebsites.net/accounts/login/'">
+                            </span>
+                            <span class="github">
+                                <img src="../img/github-logo-black.png" alt="github"
+                                    onclick="window.location.href='https://github.com/DoctahW/organizei'">
+                            </span>
+                        </section>
                     </article>
-                    <article>
-                        <div class="projeto">
-                            <img src="../img/adocao.jpg" alt="imagem">
-                            <h1>Adoção +</h1>
-                            <p>Projeto desenvolvido em Python e Flask que possui a finalidade de cadastrar animais para
-                                adoção.</p>
-                            <section class="links">
-                                <span class="github">
-                                    <img src="../img/github-logo-black.png" alt="github"
-                                        onclick="window.location.href='https://github.com/eduardommb/fp-crud-animais'">
-                                </span>
-                                <span class="linkedin">
-                                    <img src="../img/linkedin-logo.webp" alt="linkedin"
-                                        onclick="window.location.href='https://www.linkedin.com/posts/gabrielparmera_python-flask-webdevelopment-ugcPost-7400158118405419009-kxmU?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE6LVfwBYP_p0KNodEka6clWbZg298jHebM'">
-                                </span>
-                            </section>
+                    <article class="projeto cartao">
+                        <div class="imagem"><img src="../img/recife-hub.png" alt="imagem do projeto"></div>
+                        <p class="categoria mono"><i class="led"></i> web · JavaScript</p>
+                        <h2>Recife Hub</h2>
+                        <p>Um aplicativo web para consulta de rotas e informações sobre ônibus na Região Metropolitana do Recife, desenvolvido com HTML, CSS, JavaScript.</p>
+                        <div class="tecnologias-projeto">
+                            <span class="chip">HTML + CSS</span>
+                            <span class="chip">JavaScript</span>
                         </div>
-                        <div class="projeto">
-                            <img src="../img/escape-erick.png" alt="imagem do jogo Escape Erick">
-                            <h1>Escape Erick</h1>
-                            <p>Jogo estilo escape room desenvolvido na plataforma Bitsy, conhecida por sua proposta
-                                Low/No code.</p>
-                            <section class="links">
-                                <span class="site">
-                                    <img src="../img/link.png" alt="Jogar Escape Erick"
-                                        onclick="window.location.href='https://riosgabri.itch.io/escape-erick'">
-                                </span>
-                                <span class="linkedin">
-                                    <img src="../img/linkedin-logo.webp" alt="linkedin"
-                                        onclick="window.location.href='https://www.linkedin.com/posts/juliatenoriocalado_helloworld-bitsy-gamedev-ugcPost-7391999897031454720-Efql?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE6LVfwBYP_p0KNodEka6clWbZg298jHebM'">
-                                </span>
-                            </section>
-                        </div>
+                        <section class="links">
+                            <span class="site">
+                                <img src="../img/link.png" alt="Acessar o site"
+                                    onclick="window.location.href='https://recifehub.onrender.com/'">
+                            </span>
+                            <span class="github">
+                                <img src="../img/github-logo-black.png" alt="github"
+                                    onclick="window.location.href='https://github.com/LucazinnDEV/projetoIHC'">
+                            </span>
+                        </section>
                     </article>
-                    <article>
-                        <div class="projeto">
-                            <img src="../img/metodo-bissecao.jpg"
-                                alt="imagem do programa e gráfico do método da bisseção">
-                            <h1>Método da Bisseção</h1>
-                            <p>Um programa em Python que calcula uma raiz aproximada de uma função usando o Método da
-                                Bisseção.</p>
-                            <section class="links">
-                                <span class="github">
-                                    <img src="../img/github-logo-black.png" alt="github"
-                                        onclick="window.location.href='https://github.com/LarissaGiovanna/math'">
-                                </span>
-                                <span class="linkedin">
-                                    <img src="../img/linkedin-logo.webp" alt="linkedin"
-                                        onclick="window.location.href='https://www.linkedin.com/posts/larissa-giovanna_python-programaaexaeto-ciaeanciadacomputaaexaeto-activity-7382471815748648961-jqeI?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAE6LVfwBYP_p0KNodEka6clWbZg298jHebM'">
-                                </span>
-                            </section>
+                    <article class="projeto cartao">
+                        <div class="imagem"><img src="../img/piscina.png" alt="imagem do projeto"></div>
+                        <p class="categoria mono"><i class="led"></i> programação · Python</p>
+                        <h2>Área de uma Piscina</h2>
+                        <p>Programa em Python que calcula a área aproximada de uma piscina usando Integrais e Método do Trapézio.</p>
+                        <div class="tecnologias-projeto">
+                            <span class="chip">Python</span>
                         </div>
-                        <div class="projeto">
-                            <img src="../img/onibus.jpg" alt="imagem do prototipo da parada de onibus">
-                            <h1>Parada de ônibus Inteligente</h1>
-                            <p>Projeto desenvolvido no Ensino Médio que possui o objetivo de mitigar o problema das
-                                paradas de ônibus de nosso bairro, trazendo novas paradas modernas e inteligentes
-                                capazes de exibir informações sobre os ônibus de forma acessível e se adaptando às
-                                mudanças climáticas.</p>
-                            <section class="links">
-                                <span class="site">
-                                    <img src="../img/link.png" alt="Site do projeto"
-                                        onclick="window.location.href='https://jdevs-ofc.github.io/JDEVs/'">
-                                </span>
-                            </section>
-                        </div>
+                        <section class="links">
+                            <span class="github">
+                                <img src="../img/github-logo-black.png" alt="github"
+                                    onclick="window.location.href='https://github.com/LarissaGiovanna/math'">
+                            </span>
+                        </section>
                     </article>
-                </div>
-
-                <div id="projetos-pessoais" class="projetos">
-                    <article>
-                        <div class="projeto">
-                            <img src="../img/github-foundations-website.png"
-                                alt="página inicial do site de guia de estudo GitHub Foundations">
-                            <h1>GitHub Foundations Website</h1>
-                            <p>Um site que possui materiais de estudo para a realização da prova da certificação GitHub
-                                Foundations.</p>
-                            <section class="links">
-                                <span class="site">
-                                    <img src="../img/link.png" alt="Acessar o site"
-                                        onclick="window.location.href='https://larissagiovanna.github.io/github-foundations-study/'">
-                                </span>
-                                <span class="github">
-                                    <img src="../img/github-logo-black.png" alt="github"
-                                        onclick="window.location.href='https://github.com/LarissaGiovanna/github-foundations-study'">
-                                </span>
-                            </section>
+                    <article class="projeto cartao">
+                        <div class="imagem"><img src="../img/adocao.jpg" alt="imagem"></div>
+                        <p class="categoria mono"><i class="led"></i> web · Flask</p>
+                        <h2>Adoção +</h2>
+                        <p>Projeto desenvolvido em Python e Flask que possui a finalidade de cadastrar animais para adoção.</p>
+                        <div class="tecnologias-projeto">
+                            <span class="chip">Python</span>
+                            <span class="chip">Flask</span>
                         </div>
-                        <div class="projeto">
-                            <img src="../img/crash.png" alt="pagina inicial do site">
-                            <h1>Crash Bandicoot Site</h1>
-                            <p>Site reunindo informações sobre os jogos da franquia Crash Bandicoot para o PlayStation
-                                1.</p>
-                            <section class="links">
-                                <span class="site">
-                                    <img src="../img/link.png" alt="Acessar o site"
-                                        onclick="window.location.href='https://larissagiovanna.github.io/CrashBandicoot-games/'">
-                                </span>
-                                <span class="github">
-                                    <img src="../img/github-logo-black.png" alt="github"
-                                        onclick="window.location.href='https://github.com/LarissaGiovanna/CrashBandicoot-games'">
-                                </span>
-                            </section>
-                        </div>
+                        <section class="links">
+                            <span class="github">
+                                <img src="../img/github-logo-black.png" alt="github"
+                                    onclick="window.location.href='https://github.com/eduardommb/fp-crud-animais'">
+                            </span>
+                            <span class="linkedin">
+                                <img src="../img/linkedin-logo.webp" alt="linkedin"
+                                    onclick="window.location.href='https://www.linkedin.com/posts/gabrielparmera_python-flask-webdevelopment-ugcPost-7400158118405419009-kxmU?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE6LVfwBYP_p0KNodEka6clWbZg298jHebM'">
+                            </span>
+                        </section>
                     </article>
-                    <article>
-                        <div class="projeto">
-                            <img src="../img/cronometro.png" alt="imagem do prototipo da parada de onibus">
-                            <h1>Cronômetro</h1>
-                            <p>Cronômetro simples para auxilio dos estudos para o ENEM desenvolvido com HTML, CSS e
-                                JavaScript.</p>
-                            <section class="links">
-                                <span class="site">
-                                    <img src="../img/link.png" alt="Acessar o cronômetro"
-                                        onclick="window.location.href='https://larissagiovanna.github.io/cronometro-enem/'">
-                                </span>
-                                <span class="github">
-                                    <img src="../img/github-logo-black.png" alt="github"
-                                        onclick="window.location.href='https://github.com/LarissaGiovanna/cronometro-enem'">
-                                </span>
-                            </section>
+                    <article class="projeto cartao">
+                        <div class="imagem"><img src="../img/escape-erick.png" alt="imagem do jogo Escape Erick"></div>
+                        <p class="categoria mono"><i class="led"></i> jogo · Bitsy</p>
+                        <h2>Escape Erick</h2>
+                        <p>Jogo estilo escape room desenvolvido na plataforma Bitsy, conhecida por sua proposta Low/No code.</p>
+                        <div class="tecnologias-projeto">
+                            <span class="chip">Bitsy</span>
                         </div>
+                        <section class="links">
+                            <span class="site">
+                                <img src="../img/link.png" alt="Jogar Escape Erick"
+                                    onclick="window.location.href='https://riosgabri.itch.io/escape-erick'">
+                            </span>
+                            <span class="linkedin">
+                                <img src="../img/linkedin-logo.webp" alt="linkedin"
+                                    onclick="window.location.href='https://www.linkedin.com/posts/juliatenoriocalado_helloworld-bitsy-gamedev-ugcPost-7391999897031454720-Efql?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE6LVfwBYP_p0KNodEka6clWbZg298jHebM'">
+                            </span>
+                        </section>
+                    </article>
+                    <article class="projeto cartao">
+                        <div class="imagem"><img src="../img/metodo-bissecao.jpg" alt="github"></div>
+                        <p class="categoria mono"><i class="led"></i> programação · Python</p>
+                        <h2>Método da Bisseção</h2>
+                        <p>Um programa em Python que calcula uma raiz aproximada de uma função usando o Método da Bisseção.</p>
+                        <div class="tecnologias-projeto">
+                            <span class="chip">Python</span>
+                        </div>
+                        <section class="links">
+                            <span class="github">
+                                <img src="../img/github-logo-black.png" alt="github"
+                                    onclick="window.location.href='https://github.com/LarissaGiovanna/math'">
+                            </span>
+                            <span class="linkedin">
+                                <img src="../img/linkedin-logo.webp" alt="linkedin"
+                                    onclick="window.location.href='https://www.linkedin.com/posts/larissa-giovanna_python-programaaexaeto-ciaeanciadacomputaaexaeto-activity-7382471815748648961-jqeI?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAE6LVfwBYP_p0KNodEka6clWbZg298jHebM'">
+                            </span>
+                        </section>
+                    </article>
+                    <article class="projeto cartao">
+                        <div class="imagem"><img src="../img/onibus.jpg" alt="imagem do prototipo da parada de onibus"></div>
+                        <p class="categoria mono"><i class="led"></i> projeto · Ensino Médio</p>
+                        <h2>Parada de ônibus Inteligente</h2>
+                        <p>Projeto desenvolvido no Ensino Médio que possui o objetivo de mitigar o problema das paradas de ônibus de nosso bairro, trazendo novas paradas modernas e inteligentes capazes de exibir informações sobre os ônibus de forma acessível e se adaptando às mudanças climáticas.</p>
+                        <section class="links">
+                            <span class="site">
+                                <img src="../img/link.png" alt="Site do projeto"
+                                    onclick="window.location.href='https://jdevs-ofc.github.io/JDEVs/'">
+                            </span>
+                        </section>
                     </article>
                 </div>
-            </div>
+                <div id="projetos-pessoais">
+                    <article class="projeto cartao">
+                        <div class="imagem"><img src="../img/github-foundations-website.png" alt="Acessar o site"></div>
+                        <p class="categoria mono"><i class="led"></i> web · estudo</p>
+                        <h2>GitHub Foundations Website</h2>
+                        <p>Um site que possui materiais de estudo para a realização da prova da certificação GitHub Foundations.</p>
+                        <section class="links">
+                            <span class="site">
+                                <img src="../img/link.png" alt="Acessar o site"
+                                    onclick="window.location.href='https://larissagiovanna.github.io/github-foundations-study/'">
+                            </span>
+                            <span class="github">
+                                <img src="../img/github-logo-black.png" alt="github"
+                                    onclick="window.location.href='https://github.com/LarissaGiovanna/github-foundations-study'">
+                            </span>
+                        </section>
+                    </article>
+                    <article class="projeto cartao">
+                        <div class="imagem"><img src="../img/crash.png" alt="pagina inicial do site"></div>
+                        <p class="categoria mono"><i class="led"></i> site · jogos</p>
+                        <h2>Crash Bandicoot Site</h2>
+                        <p>Site reunindo informações sobre os jogos da franquia Crash Bandicoot para o PlayStation 1.</p>
+                        <section class="links">
+                            <span class="site">
+                                <img src="../img/link.png" alt="Acessar o site"
+                                    onclick="window.location.href='https://larissagiovanna.github.io/CrashBandicoot-games/'">
+                            </span>
+                            <span class="github">
+                                <img src="../img/github-logo-black.png" alt="github"
+                                    onclick="window.location.href='https://github.com/LarissaGiovanna/CrashBandicoot-games'">
+                            </span>
+                        </section>
+                    </article>
+                    <article class="projeto cartao">
+                        <div class="imagem"><img src="../img/cronometro.png" alt="imagem do prototipo da parada de onibus"></div>
+                        <p class="categoria mono"><i class="led"></i> web · JavaScript</p>
+                        <h2>Cronômetro</h2>
+                        <p>Cronômetro simples para auxilio dos estudos para o ENEM desenvolvido com HTML, CSS e JavaScript.</p>
+                        <div class="tecnologias-projeto">
+                            <span class="chip">HTML</span>
+                            <span class="chip">CSS</span>
+                            <span class="chip">JavaScript</span>
+                        </div>
+                        <section class="links">
+                            <span class="site">
+                                <img src="../img/link.png" alt="Acessar o cronômetro"
+                                    onclick="window.location.href='https://larissagiovanna.github.io/cronometro-enem/'">
+                            </span>
+                            <span class="github">
+                                <img src="../img/github-logo-black.png" alt="github"
+                                    onclick="window.location.href='https://github.com/LarissaGiovanna/cronometro-enem'">
+                            </span>
+                        </section>
+                    </article>
+                </div>
         </section>
+        <div class="espaco-final"></div>
     </main>
+
+    <nav class="navegacao-inferior">
+        <a href="../index.html">início</a>
+        <a href="projetos.html" class="atual">projetos</a>
+        <a href="trajetoria.html">trajetória</a>
+        <a href="certificacoes.html">certificados</a>
+    </nav>
     <script src="../js/projetos.js"></script>
+    <script src="../js/tema.js"></script>
 </body>
 
 </html>

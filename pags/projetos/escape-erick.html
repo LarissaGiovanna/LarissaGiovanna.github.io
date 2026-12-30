@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/projeto.css">
+    <link rel="shortcut icon" href="../img/favicon.png" type="image/x-icon">
+    <title>Portifólio - Projeto</title>
+</head>
+
+<body>
+    <header>
+        <span class="logo" onclick="window.location.href='../index.html'">
+            <i class="led"></i> LarissaGiovanna
+        </span>
+        <nav class="pags">
+            <a href="../index.html#projetos" class="atual">projetos</a>
+            <a href="trajetoria.html">trajetória</a>
+            <a href="certificacoes.html">certificações</a>
+            <a href="../index.html#contato">contato</a>
+            <button id="modo-tema" type="button">modo claro</button>
+        </nav>
+    </header>
+    <main class="container">
+        <p class="breadcrumb mono"><a href="projetos.html">projetos</a> / <span class="cor-laranja">nome-do-projeto</span></p>
+
+        <section class="hero-projeto">
+            <section class="textos">
+                <p class="mono cor-laranja">jogo · C · concluído</p>
+                <h1 class="titulo">Nome do<br><span class="cor-laranja">projeto_</span></h1>
+                <p>
+                    Uma frase curta que explica o que é o projeto e para quem ele foi feito. Troque este texto
+                    pela descrição do seu projeto.
+                </p>
+                <div class="chips">
+                    <span class="chip">C</span>
+                    <span class="chip">Raylib</span>
+                    <span class="chip">Git</span>
+                    <span class="chip verde">Novo</span>
+                </div>
+                <div class="botoes">
+                    <a href="#" class="botao botao-destaque">Ver código</a>
+                    <a href="#" class="botao cartao">Ver demo</a>
+                </div>
+            </section>
+
+            <section class="capa-area">
+                <svg aria-hidden="true" viewBox="0 0 480 40">
+                    <path class="linha" d="M0 30H120L140 10H340L360 30H480"></path>
+                    <path class="linha trilha-animada" d="M0 30H120L140 10H340L360 30H480"></path>
+                    <circle class="ponto" cx="140" cy="10" r="4"></circle>
+                    <circle class="ponto" cx="340" cy="10" r="4"></circle>
+                </svg>
+                <div class="capa cartao">
+                    <div class="slot-imagem">Capa do projeto</div>
+                </div>
+            </section>
+        </section>
+
+        <section class="ficha">
+            <div class="cartao">
+                <p class="rotulo mono">papel</p>
+                <p class="valor">Desenvolvedora</p>
+            </div>
+            <div class="cartao">
+                <p class="rotulo mono">ano</p>
+                <p class="valor">20XX</p>
+            </div>
+            <div class="cartao">
+                <p class="rotulo mono">duração</p>
+                <p class="valor">X meses</p>
+            </div>
+            <div class="cartao">
+                <p class="rotulo mono">status</p>
+                <p class="valor"><i class="led verde"></i> Concluído</p>
+            </div>
+        </section>
+
+        <section class="sobre-projeto">
+            <section class="texto-sobre">
+                <h2 class="titulo">Sobre o projeto</h2>
+                <p>
+                    Conte aqui o contexto: qual problema você quis resolver, por que escolheu este tema e como
+                    foi o processo. Use dois ou três parágrafos curtos.
+                </p>
+                <p>
+                    Descreva as decisões técnicas mais importantes e o que você faria diferente numa próxima
+                    versão.
+                </p>
+            </section>
+            <section class="funcionalidades">
+                <div class="cartao">
+                    <p class="mono cor-laranja"><i class="led"></i> funcionalidades</p>
+                    <p class="funcionalidade">Funcionalidade principal</p>
+                    <p class="funcionalidade">Segunda funcionalidade</p>
+                    <p class="funcionalidade">Terceira funcionalidade</p>
+                    <p class="funcionalidade">Quarta funcionalidade</p>
+                </div>
+            </section>
+        </section>
+
+        <section class="desafios">
+            <h2 class="titulo">Desafios e aprendizados</h2>
+            <div class="lista-desafios">
+                <article class="cartao cartao-desafio">
+                    <p class="mono cor-laranja">01 · desafio</p>
+                    <h3>Título do desafio</h3>
+                    <p>Explique o que deu errado ou foi difícil e como você resolveu.</p>
+                </article>
+                <article class="cartao cartao-desafio">
+                    <p class="mono cor-laranja">02 · desafio</p>
+                    <h3>Título do desafio</h3>
+                    <p>Explique o que deu errado ou foi difícil e como você resolveu.</p>
+                </article>
+                <article class="cartao cartao-desafio">
+                    <p class="mono cor-verde">03 · aprendizado</p>
+                    <h3>O que levei daqui</h3>
+                    <p>Resuma a principal lição que o projeto deixou.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="galeria">
+            <h2 class="titulo">Galeria</h2>
+            <div class="lista-galeria">
+                <div class="cartao cartao-galeria">
+                    <div class="slot-imagem">Imagem 1</div>
+                </div>
+                <div class="cartao cartao-galeria">
+                    <div class="slot-imagem">Imagem 2</div>
+                </div>
+                <div class="cartao cartao-galeria">
+                    <div class="slot-imagem">Imagem 3</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="proximo cartao">
+            <div class="textos-proximo">
+                <p class="rotulo mono">próximo projeto</p>
+                <h2 class="titulo">Organizei</h2>
+            </div>
+            <a href="projetos.html" class="mono">todos os projetos</a>
+            <a href="#" class="botao botao-destaque">Ver próximo</a>
+        </section>
+        <div class="espaco-final"></div>
+    </main>
+
+    <nav class="navegacao-inferior">
+        <a href="../index.html">início</a>
+        <a href="projetos.html" class="atual">projetos</a>
+        <a href="trajetoria.html">trajetória</a>
+        <a href="certificacoes.html">certificados</a>
+    </nav>
+    <script src="../js/tema.js"></script>
+</body>
+
+</html>
