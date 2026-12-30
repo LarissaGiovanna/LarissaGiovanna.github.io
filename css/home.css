@@ -170,6 +170,11 @@
     overflow: hidden;
 }
 
+.projeto-home .imagem a {
+    display: block;
+    height: 100%;
+}
+
 .projeto-home .imagem img {
     width: 100%;
     height: 100%;
